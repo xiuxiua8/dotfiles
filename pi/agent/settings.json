@@ -1,0 +1,26 @@
+{
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "codexapi",
+  "defaultModel": "gpt-6.3-astra",
+  "theme": "monokai-refined",
+  "fullscreenWheelScrollLines": 10,
+  "skills": [
+    "!@HOME@/.agents/skills/**"
+  ],
+  "packages": [
+    {
+      "source": "npm:pi-zentui",
+      "extensions": [
+        "-extensions/zentui/index.ts"
+      ]
+    },
+    "./zilong-ui.ts",
+    "npm:codex-computer-use-mcp",
+    "npm:@buyong/pi-codex-auto-review",
+    "npm:pi-ask-user"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@buyong/pi-codex-auto-review\",\"scope\":\"user\"}": "0.8.5"
+  },
+  "hideThinkingBlock": false
+}

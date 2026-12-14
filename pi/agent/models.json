@@ -1,0 +1,109 @@
+{
+  "providers": {
+    "codexapi": {
+      "name": "codex api",
+      "baseUrl": "http://127.0.0.1:52251/v1",
+      "api": "openai-responses",
+      "models": [
+        {
+          "api": "openai-responses",
+          "compat": {
+            "promptCacheKeyMode": "enabled",
+            "sessionAffinityFormat": "openai",
+            "supportsMaxOutputTokens": false
+          },
+          "id": "gpt-6.1-sol",
+          "name": "gpt-6.1-sol",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 128000,
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": "low",
+            "medium": "medium",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "max"
+          }
+        },
+        {
+          "api": "openai-responses",
+          "compat": {
+            "promptCacheKeyMode": "enabled",
+            "sessionAffinityFormat": "openai",
+            "supportsMaxOutputTokens": false
+          },
+          "id": "gpt-6.3-astra",
+          "name": "gpt-6.3-astra",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 128000,
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": "low",
+            "medium": "medium",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "max"
+          }
+        },
+        {
+          "id": "codex-auto-review",
+          "name": "codex-auto-review",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 128000,
+          "maxTokens": 16384
+        },
+        {
+          "id": "gpt-image-2.6",
+          "name": "gpt-image-2.6",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 128000,
+          "maxTokens": 16384
+        },
+        {
+          "api": "openai-responses",
+          "compat": {
+            "promptCacheKeyMode": "enabled",
+            "sessionAffinityFormat": "openai",
+            "supportsMaxOutputTokens": false
+          },
+          "id": "gpt-6-luna",
+          "name": "gpt-6-luna",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 128000,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": "medium",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "max"
+          }
+        }
+      ]
+    }
+  }
+}
